@@ -1,0 +1,26 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+header h1 {
+  font-size: 2rem;
+}
+
+header p {
+  font-size: 1.1rem;
+}
+
+#exportPDF {
+  min-width: 150px;
+}
+
+.table-responsive {
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+footer {
+  position: relative;
+}
+
+

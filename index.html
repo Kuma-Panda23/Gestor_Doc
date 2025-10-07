@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestor de Documentos</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Librerías -->
+  <script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.28/jspdf.plugin.autotable.min.js"></script>
+  <script src="https://www.kryogenix.org/code/browser/sorttable/sorttable.js"></script>
+
+  <!-- CSS propio -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light">
+
+  <header class="bg-primary text-white text-center py-4 shadow">
+    <h1>📁 Gestor de Documentos</h1>
+    <p>Visualiza, filtra y exporta tus archivos Excel</p>
+  </header>
+
+  <main class="container my-4">
+
+    <div class="row g-3 mb-3">
+      <div class="col-md-3">
+        <input type="file" id="excelFiles" class="form-control" accept=".xlsx, .xls" multiple>
+      </div>
+      <div class="col-md-3">
+        <select id="bookSelect" class="form-select">
+          <option value="">Seleccionar libro</option>
+        </select>
+      </div>
+      <div class="col-md-3">
+        <select id="sheetSelect" class="form-select">
+          <option value="">Seleccionar hoja</option>
+        </select>
+      </div>
+      <div class="col-md-3">
+        <input type="text" id="searchInput" class="form-control" placeholder="Buscar en la tabla...">
+      </div>
+    </div>
+
+    <div class="mb-3">
+      <button id="exportPDF" class="btn btn-success">Exportar a PDF</button>
+    </div>
+
+    <div class="table-responsive shadow-sm bg-white rounded">
+      <table id="dataTable" class="table table-striped table-bordered sortable"></table>
+    </div>
+
+  </main>
+
+  <footer class="bg-primary text-white text-center py-3 mt-4">
+    <p>Desarrollado por Abad | Proyecto Interno</p>
+  </footer>
+
+  <!-- JS propio -->
+  <script src="script.js"></script>
+
+</body>
+</html>
